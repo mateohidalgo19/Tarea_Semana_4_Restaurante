@@ -13,7 +13,7 @@ El sistema permite registrar productos y clientes, almacenar su información y m
 ## 2. Descripción de las clases
 
 ### Producto
-Representa los productos disponibles en el restaurante. Contiene los atributos nombre, categoria y precio. Utiliza el método especial __str__() para mostrar su información.
+Representa los productos disponibles en el restaurante. Contiene los atributos nombre, categoría y precio. Utiliza el método especial `__str__()` para mostrar su información.
 
 ### Cliente
 Representa a las personas que visitan el restaurante. Contiene los atributos nombre y telefono, además del método __str__().
